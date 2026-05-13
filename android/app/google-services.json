@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "822388982282",
+    "project_id": "mobile-app-fitness-31876",
+    "storage_bucket": "mobile-app-fitness-31876.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822388982282:android:b34dcb33f07cb3390c15f3",
+        "android_client_info": {
+          "package_name": "mobile.fitness.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDXXJfbD0qyZ9Oiv7-ffgyAtQE7ciZ2US4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
